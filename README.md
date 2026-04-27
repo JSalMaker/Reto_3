@@ -67,6 +67,10 @@ El profesor quería que nosotros fuéramos capaces de diseñar un programa el cu
 	rectangulo = Rectangle(linea_izquier, linea_arriba, linea_derecha, linea_abajo)
 
 	print(linea_abajo.length)
+ print(rectangulo)
+ print(linea_arriba.slope)
+ print(len(rectangulo.lines))
+
 
 El segundo ejercicio, fue un ejercicio aun de herencias y de clases que trataba de recrear un menú de restaurante el cual debía tener sus respectivos precios, bebidas, aperitivos y platos fuertes, donde la herencia se vería reflejada en el de una clase padre
 La cual seria "menuitem" la cual heredera a las demás nombre y precio, el código a continuación:
@@ -157,7 +161,3 @@ La cual seria "menuitem" la cual heredera a las demás nombre y precio, el códi
 
 	mi_orden.resivo()
 
-
-print(rectangulo)
-print(linea_arriba.slope)
-print(len(rectangulo.lines))
