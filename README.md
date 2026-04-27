@@ -65,8 +65,7 @@ El profesor quería que nosotros fuéramos capaces de diseñar un programa el cu
 	linea_abajo = Line(punto4, punto1)
 
 	rectangulo = Rectangle(linea_izquier, linea_arriba, linea_derecha, linea_abajo)
-
-	print(linea_abajo.length)
+ print(linea_abajo.length)
  print(rectangulo)
  print(linea_arriba.slope)
  print(len(rectangulo.lines))
